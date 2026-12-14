@@ -1,5 +1,17 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
 body {
+    margin: 0;
+    padding: 16px;
+    min-height: 100vh;
+    overflow-x: hidden;
     background: linear-gradient(to left, rgb(111, 250, 255), rgb(29, 183, 255));
+    font-family: Arial, sans-serif;
+    color: white;
 }
 
 .header {
@@ -7,33 +19,92 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    text-align: center;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.header h4 {
+    margin: 0;
+    max-width: 600px;
+    line-height: 1.4;
 }
 
 .main {
     display: flex;
-    flex-direction: row;
-    justify-content: flex-start;
-    align-items: flex-start;
-    gap: 25px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.left,
+.right {
+    width: 100%;
+}
+
+.left section {
+    margin-bottom: 14px;
+}
+
+.left h3 {
+    margin: 0 0 6px;
 }
 
 .txt {
-    font-family: Arial;
+    font-family: Arial, sans-serif;
     color: white;
 }
 
 .select {
+    width: 100%;
+    min-height: 44px;
+    padding: 8px 12px;
+    font-size: 16px;
     border: 2px solid rgb(255, 255, 255);
     border-radius: 8px;
-
+    background-color: rgba(255, 255, 255, 0.92);
+    color: #111;
 }
 
 #title {
+    margin: 0;
+    padding: 10px 16px;
+    font-size: clamp(1.5rem, 4vw, 2.2rem);
     border: 2px solid rgb(169, 250, 232);
     border-radius: 8px;
 }
 
 #resposta {
-   font-size: 20px; 
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    line-height: 1.5;
+    word-break: break-word;
 }
 
+@media (min-width: 768px) {
+    body {
+        padding: 24px;
+    }
+
+    .main {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 32px;
+    }
+
+    .left {
+        flex: 1 1 55%;
+    }
+
+    .right {
+        flex: 1 1 40%;
+        position: sticky;
+        top: 24px;
+    }
+
+    .select {
+        max-width: 420px;
+    }
+}
