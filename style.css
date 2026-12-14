@@ -1,0 +1,39 @@
+body {
+    background: linear-gradient(to left, rgb(111, 250, 255), rgb(29, 183, 255));
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.main {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+.txt {
+    font-family: Arial;
+    color: white;
+}
+
+.select {
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 8px;
+
+}
+
+#title {
+    border: 2px solid rgb(169, 250, 232);
+    border-radius: 8px;
+}
+
+#resposta {
+   font-size: 20px; 
+}
+
