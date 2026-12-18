@@ -488,7 +488,7 @@ function atualizarResultado() {
     .filter(Boolean);
 
   if (listasSelecionadas.length === 0) {
-    resposta.textContent = "...";
+    resposta.textContent = "(...)";
     return;
   }
 
